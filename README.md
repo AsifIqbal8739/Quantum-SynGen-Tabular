@@ -12,3 +12,5 @@ multi_depth.py is used to train the model using Credit Card Fraud dataset
 multi_depth_comp.py is used for Computer Activity dataset
 
 The ablation experiments can be executed using the Ablation_*.py scripts.
+
+Download the credit card fraud dataset from https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud and place it in the Datasets folder.
