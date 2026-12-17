@@ -6,6 +6,9 @@ A. Iqbal, M. N. Aman, U. Javaid and B. Sikdar, "HiQ-GAN: A Hierarchical Quantum 
 Library dependencies with their exact versions are detailed in the manuscript.
 
 # Code info
+
 Hyperparameters testing using Main_HyperExp.py
 multi_depth.py is used to train the model using Credit Card Fraud dataset
 multi_depth_comp.py is used for Computer Activity dataset
+
+The ablation experiments can be executed using the Ablation_*.py scripts.
